@@ -1,0 +1,109 @@
+# --------------------------------------------------
+# KiCad Project Git Ignore
+# Works with KiCad 6 and 7+
+# --------------------------------------------------
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.bak
+*.tmp
+*.swp
+*.swo
+*.lock
+*.orig
+*.autosave
+.dist
+# Backup files
+*~
+*.kicad_prl
+*.bck
+*.000
+*.zip
+
+# KiCad autosave and recovery
+_autosave-*
+*.tmp-bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+
+# KiCad generated cache files
+*-cache.lib
+*-cache.dcm
+*-backups/
+*-save.pro
+*-rescue.lib
+*-rescue.dcm
+*-rescue.kicad_sch
+
+# KiCad build outputs (fabrication & exports)
+*.gbr
+*.drl
+*.pos
+*.csv
+*.xml
+*.net
+*.zip
+*.rpt
+*.cmp
+*.fab
+*.pdf
+*.step
+*.stp
+*.3dshapes/
+fp-info-cache
+
+# Simulation files
+*.raw
+*.cir
+*.out
+*.log
+*.spice
+
+# 3D model cache
+*.wrl
+*.x3d
+*.step
+*.stp
+3d/
+*.3dshapes
+
+# Gerbers and production output directories
+/fabrication/
+/gerbers/
+/manufacturing/
+/outputs/
+/plots/
+/export/
+
+# KiCad 7 specific files
+*.kicad_pro-bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.kicad_dru
+*.kicad_3dshapes
+fp-info-cache
+sym-lib-table-bak
+fp-lib-table-bak
+
+# Simulation temp files
+sim/
+pspice/
+ngspice/
+
+# User specific settings
+*.json
+*.ini
+*.user
+
+# --------------------------------------------------
+# Keep core project files
+# --------------------------------------------------
+!*.kicad_pcb
+!*.kicad_sch
+!*.kicad_pro
+!*.kicad_sym
+!*.pretty/
+!sym-lib-table
+!fp-lib-table
+!README.md

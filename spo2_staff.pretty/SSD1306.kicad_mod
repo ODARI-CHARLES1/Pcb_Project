@@ -1,0 +1,249 @@
+(footprint "SSD1306"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "8d99a422-88c7-43a6-876d-c74a0d8552d1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "SSD1306"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "b45e688c-0a7b-495e-a3cc-dc2c93044de1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ab22a34e-adf8-40ee-8183-12cefea64c4c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5f1dd001-7053-4317-9fc7-233c669c01f7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -14 -14)
+		(end 14 -14)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "05f99e0d-4a17-4fb5-97b1-bb989a8cf266")
+	)
+	(fp_line
+		(start -14 14)
+		(end -14 -14)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "15ec9311-208f-4512-978e-32b5d8064ed8")
+	)
+	(fp_line
+		(start 14 -14)
+		(end 14 14)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "54e72df4-a9b7-4ba3-93c0-c89603e833ac")
+	)
+	(fp_line
+		(start 14 14)
+		(end -14 14)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "e62dda03-33d0-40f3-9106-e339572ec996")
+	)
+	(fp_rect
+		(start -14 -14)
+		(end 14 14)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "d4823b79-131f-419e-9e17-d3fde99a526e")
+	)
+	(fp_text user "SCL"
+		(at 1.5 -6.5 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "229986cf-e508-44cd-9933-5260ec46d2c0")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "GND"
+		(at -3.5 -6.5 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "5e2a5d1b-bd63-4322-8317-a6b6805f8da9")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "VCC"
+		(at -1 -6.5 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "a542a890-33f1-4d26-9477-9e4543dff25b")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "SDA"
+		(at 4 -6.5 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "d6ed2d79-5a54-4f0c-a2ac-9a17c5d8458d")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "d7450be3-0198-401b-8015-4660cb22af68")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -4.08 -10.16)
+		(size 1.8 1.8)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "06619c8f-c6dd-4a17-83f2-f3c48d0fbcaf")
+	)
+	(pad "2" thru_hole circle
+		(at -1.54 -10.16)
+		(size 1.8 1.8)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "39c88421-2824-41d9-835b-b88eb641e947")
+	)
+	(pad "3" thru_hole circle
+		(at 1 -10.16)
+		(size 1.8 1.8)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "4450eecb-338a-449f-8550-c0e24cdbd8fa")
+	)
+	(pad "4" thru_hole circle
+		(at 3.54 -10.16)
+		(size 1.8 1.8)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "64a7a150-a853-4d19-8dbf-a30a3ad44d7a")
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.SilkS")
+		(uuid "6f28bb56-c4ea-4faf-840d-6794df5de4e2")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks allowed)
+			(vias allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints not_allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy -14 -14) (xy 14 -14) (xy 14 14) (xy -14 14)
+			)
+		)
+	)
+	(embedded_fonts no)
+	(model "C:/Users/User/Downloads/DM-OLED096-636/DM-OLED096-636.step"
+		(opacity 0.9000)
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 0.95 0.6001 0.88)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)
